@@ -1,0 +1,320 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f7fb;
+    color: #263746;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #ffffff;
+    padding: 25px 8%;
+    border-bottom: 1px solid #e2eaf1;
+}
+
+header h1 {
+    color: #2785a8;
+    font-size: 32px;
+}
+
+header p {
+    color: #718397;
+    font-size: 14px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #2785a8;
+    padding: 14px 8%;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d8f1fa;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    color: #263f52;
+    margin-bottom: 8px;
+}
+
+section p {
+    color: #718397;
+}
+
+/* PET LIST */
+#pet-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+/* PET CARD */
+.pet-card {
+    background-color: white;
+    border: 1px solid #e2eaf1;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(40, 70, 90, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pet-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(40, 70, 90, 0.12);
+}
+
+.pet-card h3 {
+    color: #2785a8;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.pet-card p {
+    color: #536879;
+    margin-bottom: 8px;
+}
+
+/* BUTTONS */
+.pet-card a {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #2785a8;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pet-card a:hover {
+    background-color: #1d6987;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2eaf1;
+    text-align: center;
+    padding: 22px;
+    color: #718397;
+    margin-top: 60px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        padding: 14px 20px;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 18px;
+    }
+}
+
+/* PET DETAILS */
+
+.details-card {
+    background-color: white;
+    border: 1px solid #e2eaf1;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(40, 70, 90, 0.06);
+    margin-top: 20px;
+}
+
+.details-card h2 {
+    color: #2785a8;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.details-card p {
+    color: #536879;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #2785a8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-button:hover {
+    background-color: #1d6987;
+}
+
+/* REGISTRATION FORM */
+
+.form-card {
+    background-color: white;
+    border: 1px solid #e2eaf1;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 650px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(40, 70, 90, 0.06);
+}
+
+.form-card label {
+    display: block;
+    color: #354e60;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.form-card input,
+.form-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd9e3;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #263746;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+    outline: 2px solid #2785a8;
+    border-color: #2785a8;
+}
+
+.submit-button {
+    margin-top: 25px;
+    background-color: #2785a8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #1d6987;
+}
+
+.submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#form-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* EDIT AND DELETE BUTTONS */
+
+.action-button,
+.delete-button {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.action-button {
+    background-color: #2785a8;
+    color: white;
+}
+
+.action-button:hover {
+    background-color: #1d6987;
+}
+
+.delete-button {
+    background-color: #dc6262;
+    color: white;
+    border: none;
+}
+
+.delete-button:hover {
+    background-color: #b94343;
+}
+
+/* ACTIVITY HISTORY */
+
+.history-entry {
+    padding: 18px 0;
+    border-bottom: 1px solid #e2eaf1;
+}
+
+.history-entry h3 {
+    color: #2785a8;
+    margin-bottom: 5px;
+}
+
+.history-entry p {
+    color: #536879;
+}
+
+.history-entry small {
+    color: #8293a2;
+}
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd9e3;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #263746;
+    resize: vertical;
+}
+
+.form-card textarea:focus {
+    outline: 2px solid #2785a8;
+    border-color: #2785a8;
+}
