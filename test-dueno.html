@@ -1,0 +1,80 @@
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Dueño | VetCare</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>VetCare</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="form.html">Registrar Mascota</a>
+        <a href="test-dueno.html">Registrar Dueño</a>
+        <a href="history.html">Historial</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Registrar Nuevo Dueño</h2>
+            <p>Completa la información del dueño para registrarlo en VetCare.</p>
+
+            <div class="form-card">
+
+                <form id="dueno-form">
+
+                    <label for="nombre">Nombre completo</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        maxlength="100"
+                        placeholder="Ej. María Rodríguez"
+                        required
+                    >
+
+                    <label for="telefono">Teléfono</label>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        maxlength="20"
+                        placeholder="Ej. 787-123-4567"
+                    >
+
+                    <button
+                        type="submit"
+                        id="submit-btn"
+                        class="submit-button"
+                    >
+                        Registrar Dueño
+                    </button>
+
+                </form>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+        <a href="index.html" class="back-button">← Volver al inicio</a>
+
+    </main>
+
+    <footer>
+        <p>VetCare &copy; 2026 - Sistema de Gestión Veterinaria</p>
+        <p>Desarrollado por Ian A. Rodriguez Ortiz</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/duenos.js"></script>
+
+</body>
+</html>

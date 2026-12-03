@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCare | Panel Principal</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>VetCare</h1>
+        <p>Sistema de Gestión Veterinaria</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="form.html">Registrar Mascota</a>
+        <a href="history.html">Historial</a>
+        <a href="test-dueno.html">Registrar Dueño</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Panel Principal</h2>
+            <p>Administra y consulta las mascotas registradas.</p>
+        </section>
+
+        <section>
+            <h2>Mascotas Registradas</h2>
+
+            <p id="loading">Cargando mascotas...</p>
+
+            <div id="pet-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>VetCare &copy; 2026 - Sistema de Gestión Veterinaria</p>
+        <p>Desarrollado por Ian A. Rodriguez Ortiz</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
